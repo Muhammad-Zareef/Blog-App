@@ -276,7 +276,7 @@ document.querySelector('#blogImage').addEventListener('change', function (e) {
         reader.onload = async function(e) {
             const imgURL = e.target.result;
             document.getElementById('newImage').innerHTML = `
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 mb-2">
                     <div class="card">
                         <img src="${imgURL}" class="card-img-top" alt="" style="width: 100%; height: auto; border-top-left-radius: 7px; border-top-right-radius: 7px;" />
                     </div>
